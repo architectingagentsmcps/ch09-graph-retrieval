@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "chapter": 9,
+  "checks": [
+    "persisted graph with original relation provenance",
+    "prerequisite order and lookup contrast",
+    "cycle and missing-node fixtures fail without mutation",
+    "admission before node-budget overrun"
+  ],
+  "artifacts": {
+    "plan": {
+      "status": "completed",
+      "reason_code": "PREREQUISITES_ORDERED",
+      "target": "access-control-lists",
+      "ordered_lessons": [
+        {
+          "id": "ipv4-subnetting",
+          "title": "IPv4 subnet boundaries",
+          "source_sha256": "f2f055d1c3be7c1652237fe0c8533e958eb9690db6995b103017018398833441",
+          "objective_ids": [
+            "1.6"
+          ]
+        },
+        {
+          "id": "network-access-vlans",
+          "title": "VLANs and broadcast domains",
+          "source_sha256": "4a0a4b8551f8488ba657d888f1201cdabf33b247f412889811bc6f2a72a608ab",
+          "objective_ids": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "routing-decisions",
+          "title": "Longest prefix match",
+          "source_sha256": "fc9d6bd808b02f83a3c8aa0cfc649019f56fd3e454ece3386bb87351aa38d847",
+          "objective_ids": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "access-control-lists",
+          "title": "Reading an IPv4 ACL",
+          "source_sha256": "185f63a98152f17aa0eb5e2526f682def0d1d485fb5c823aaaa0c44410156d32",
+          "objective_ids": [
+            "5.6"
+          ]
+        }
+      ],
+      "admitted_nodes": [
+        "access-control-lists",
+        "routing-decisions",
+        "ipv4-subnetting",
+        "network-access-vlans"
+      ],
+      "direct_lookup": [
+        {
+          "id": "access-control-lists",
+          "title": "Reading an IPv4 ACL",
+          "source_sha256": "185f63a98152f17aa0eb5e2526f682def0d1d485fb5c823aaaa0c44410156d32",
+          "objective_ids": [
+            "5.6"
+          ]
+        }
+      ],
+      "graph_added_ids": [
+        "ipv4-subnetting",
+        "network-access-vlans",
+        "routing-decisions"
+      ],
+      "graph_sha256": "030607f226312545997fbf33f0da80970d8640482177fdc3b7af6e112b093355",
+      "max_nodes": 6,
+      "relation_count": 4,
+      "limitations": [
+        "Original draft teaching relations, not official Cisco prerequisites or a protocol dependency proof.",
+        "Direct lookup retrieves the requested source. Graph traversal adds the authored prerequisite chain.",
+        "A failed plan may retain partial work; it is not a complete recommended learning path.",
+        "No effectiveness, latency, LLM superiority or certification-pass claim."
+      ]
+    }
+  },
+  "qualification": "Deterministic author-machine acceptance, not production or independent review"
+}

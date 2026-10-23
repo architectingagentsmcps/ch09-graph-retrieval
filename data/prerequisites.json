@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "review_status": "author-draft",
+  "authorship": "Original authored learning-path relations, not an official Cisco dependency map",
+  "edges": [
+    {"source": "ipv4-subnetting", "target": "routing-decisions", "reason": "Address boundaries help explain destination-prefix matching."},
+    {"source": "network-access-vlans", "target": "routing-decisions", "reason": "Separate broadcast domains motivate the distinction between switching and inter-subnet routing."},
+    {"source": "routing-decisions", "target": "access-control-lists", "reason": "A packet path helps reason about the interface and direction of a filtering rule."},
+    {"source": "dhcp-and-dns", "target": "rest-and-json", "reason": "Host configuration and naming give practical context for reaching an HTTP service."}
+  ]
+}

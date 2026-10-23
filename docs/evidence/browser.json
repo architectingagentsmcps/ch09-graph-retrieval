@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "chapter": 9,
+  "checks": [
+    "chapter-specific overview",
+    "actual six-node diagram and prerequisite-first plan",
+    "cycle, missing node and node-budget failures explicit",
+    "390px layout has no document-level horizontal overflow",
+    "common three-policy baseline preserved",
+    "all actual API methods, including PUT/DELETE, and self-hosted Swagger",
+    "specific flashcards and actual code inspection",
+    "seven original chapter-specific questions graded"
+  ],
+  "page_errors": [],
+  "scope": "Author-machine browser acceptance, not independent learner proof"
+}

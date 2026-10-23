@@ -1,0 +1,103 @@
+{
+  "number": 9,
+  "slug": "graph-retrieval",
+  "title": "Follow the Prerequisites",
+  "goal": "Explore an original prerequisite graph, compare direct lookup and traverse with explicit failure bounds.",
+  "port": 8288,
+  "knowledge": {
+    "about": "Chapter 9: Follow the Prerequisites. Explore an original prerequisite graph, compare direct lookup and traverse with explicit failure bounds. Original partial v1.1 corpus; independent review pending; no real-device writes or certification guarantee.",
+    "concept": "Explore an original prerequisite graph, compare direct lookup and traverse with explicit failure bounds. Change one input, retain the adverse result, then explain the boundary.",
+    "architecture": "React -> typed graph API -> PostgreSQL adjacency records -> bounded DAG validation and prerequisite traversal -> ordered source-backed lesson plan. The direct-lookup contrast is returned alongside the actual graph result.",
+    "patterns": "Adjacency lists, cycle detection, prerequisite-first ordering and node admission. A graph adds authored relations; it does not prove better answers or learner outcomes.",
+    "formulas": "DAG traversal is O(V + E) on this bounded six-node graph. visited_nodes <= max_nodes; unknown references and cycles fail visibly.",
+    "models": "Default: deterministic control and extractive evidence, no model or embedding calls. Azure is opt-in only for the common comparison proposer; it does not authorize memory writes or validate facts. Live Azure is not qualified by these tests.",
+    "code": "chapter_features.py registers the distinct contracts and behavior. Chapter 8 additionally uses retrieval.py for indexing and the LangChain pipeline. core.py and the separate agent/MCP modules preserve the common comparison baseline.",
+    "tools": "Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, native MCP, React, TypeScript, Vite, Docker Compose and pytest. LangChain Core is actually used by Chapter 8's Runnable pipeline. No vector database, embedding model or Temporal execution is falsely claimed by these chapters."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Which way does an edge point here?",
+      "options": [
+        "Prerequisite to dependent concept",
+        "Always alphabetically",
+        "From user to password",
+        "Toward a higher exam score"
+      ],
+      "correct": 0,
+      "explanation": "Prerequisite to dependent concept."
+    },
+    {
+      "id": "q2",
+      "question": "What must happen when the graph contains a cycle?",
+      "options": [
+        "Hide the edge",
+        "Return a visible graph failure",
+        "Loop forever",
+        "Invent an order"
+      ],
+      "correct": 1,
+      "explanation": "Return a visible graph failure."
+    },
+    {
+      "id": "q3",
+      "question": "What does a missing node mean?",
+      "options": [
+        "The learner failed",
+        "The edge is approved",
+        "The relation cannot be safely traversed",
+        "The graph is faster"
+      ],
+      "correct": 2,
+      "explanation": "The relation cannot be safely traversed."
+    },
+    {
+      "id": "q4",
+      "question": "What does a traversal budget limit?",
+      "options": [
+        "The number of opinions",
+        "The exam date",
+        "The source language",
+        "Admitted visited nodes"
+      ],
+      "correct": 3,
+      "explanation": "Admitted visited nodes."
+    },
+    {
+      "id": "q5",
+      "question": "What does direct lookup return in the comparison?",
+      "options": [
+        "Every ancestor",
+        "The requested lesson, not its prerequisite chain",
+        "A new model",
+        "A certificate"
+      ],
+      "correct": 1,
+      "explanation": "The requested lesson, not its prerequisite chain."
+    },
+    {
+      "id": "q6",
+      "question": "Is this graph an official Cisco dependency map?",
+      "options": [
+        "Yes",
+        "Only when acyclic",
+        "No, it is original draft teaching structure",
+        "Only in PostgreSQL"
+      ],
+      "correct": 2,
+      "explanation": "No, it is original draft teaching structure."
+    },
+    {
+      "id": "q7",
+      "question": "What is the bounded adjacency traversal complexity?",
+      "options": [
+        "O(V + E) for the admitted graph",
+        "Always O(1)",
+        "Always exponential",
+        "An LLM token price"
+      ],
+      "correct": 0,
+      "explanation": "O(V + E) for the admitted graph."
+    }
+  ]
+}
